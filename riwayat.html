@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Layanan | SILM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="container navbar-content">
+
+            <a href="index.html" class="logo">
+                📚 SILM
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </label>
+
+            <nav>
+
+                <ul class="nav-menu">
+
+                    <li>
+                        <a href="index.html">
+                            Beranda
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="layanan.html">
+                            Form Layanan
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="riwayat.html" class="active">
+                            Data Layanan
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ================= ISI ================= -->
+
+    <main>
+
+        <section class="section">
+
+            <div class="container">
+
+                <h1>
+                    Data Pengajuan Layanan
+                </h1>
+
+                <p class="section-text">
+
+                    Daftar seluruh pengajuan layanan mahasiswa.
+
+                </p>
+
+                <!-- Toolbar -->
+
+                <div class="toolbar">
+
+                    <span id="jumlahData">
+
+                        Total Data : 0
+
+                    </span>
+
+                    <button
+                        id="btnHapusSemua"
+                        class="btn btn-danger"
+                        style="display:none;">
+
+                        Hapus Semua
+
+                    </button>
+
+                </div>
+
+                <!-- Tabel -->
+
+                <div class="table-responsive">
+
+                    <table class="data-table">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>No</th>
+                                <th>Nama</th>
+                                <th>NIM</th>
+                                <th>Program Studi</th>
+                                <th>Jenis Layanan</th>
+                                <th>Tanggal</th>
+                                <th>Keterangan</th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody id="tableBody">
+
+                            <!-- Data ditampilkan menggunakan JavaScript -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <!-- Empty State -->    
+
+                <div
+                    id="emptyState"
+                    class="empty-state"
+                    style="display:none;">
+
+                    <h3>
+
+                        Belum Ada Data
+
+                    </h3>
+
+                    <p>
+
+                        Silakan melakukan pengajuan layanan terlebih dahulu.
+
+                    </p>
+
+                    <a
+                        href="layanan.html"
+                        class="btn btn-primary">
+
+                        Tambah Data
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+
+                <h3>
+
+                    📚 SILM
+
+                </h3>
+
+                <p>
+
+                    Sistem Informasi Layanan Mahasiswa berbasis web.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>
+
+                    Menu
+
+                </h4>
+
+                <ul>
+
+                    <li>
+
+                        <a href="index.html">
+
+                            Beranda
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="layanan.html">
+
+                            Form Layanan
+
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <a href="riwayat.html">
+
+                            Data Layanan
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 Sistem Informasi Layanan Mahasiswa
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

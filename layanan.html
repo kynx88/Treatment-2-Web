@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Layanan | SILM</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="container navbar-content">
+
+            <a href="index.html" class="logo">
+                📚 SILM
+            </a>
+
+            <input type="checkbox" id="menu-toggle">
+
+            <label for="menu-toggle" class="menu-icon">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </label>
+
+            <nav>
+
+                <ul class="nav-menu">
+
+                    <li><a href="index.html">Beranda</a></li>
+
+                    <li><a href="layanan.html" class="active">Form Layanan</a></li>
+
+                    <li><a href="riwayat.html">Data Layanan</a></li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <!-- ================= FORM ================= -->
+
+    <main>
+
+        <section class="section">
+
+            <div class="container">
+
+                <h1>
+                    Form Pengajuan Layanan
+                </h1>
+
+                <p class="section-text">
+                    Lengkapi data di bawah ini untuk melakukan pengajuan layanan akademik.
+                </p>
+
+                <form id="formLayanan" class="form-card">
+
+                    <fieldset>
+
+                        <legend>Data Mahasiswa</legend>
+
+                        <p id="formError" class="form-error"></p>
+
+                        <div class="form-group">
+
+                            <label for="nama">
+                                Nama Mahasiswa
+                            </label>
+
+                            <input type="text"
+                                id="nama"
+                                placeholder="Masukkan nama lengkap">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="nim">
+                                NIM
+                            </label>
+
+                            <input type="text"
+                                id="nim"
+                                maxlength="8"
+                                placeholder="Contoh : 23140101">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="prodi">
+                                Program Studi
+                            </label>
+
+                            <select id="prodi">
+
+                                <option value="">
+                                    -- Pilih Program Studi --
+                                </option>
+
+                                <option value="Sistem Informasi">
+                                    Sistem Informasi
+                                </option>
+
+                                <option value="Teknik Informatika">
+                                    Teknik Informatika
+                                </option>
+
+                                <option value="Manajemen">
+                                    Manajemen
+                                </option>
+
+                                <option value="Akuntansi">
+                                    Akuntansi
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="layanan">
+                                Jenis Layanan
+                            </label>
+
+                            <select id="layanan">
+
+                                <option value="">
+                                    -- Pilih Layanan --
+                                </option>
+
+                                <option value="Surat Aktif Kuliah">
+                                    Surat Aktif Kuliah
+                                </option>
+
+                                <option value="Transkrip Nilai">
+                                    Transkrip Nilai
+                                </option>
+
+                                <option value="Cuti Akademik">
+                                    Cuti Akademik
+                                </option>
+
+                                <option value="Perubahan Data">
+                                    Perubahan Data
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="tanggal">
+                                Tanggal Pengajuan
+                            </label>
+
+                            <input type="date"
+                                id="tanggal">
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="keterangan">
+                                Keterangan
+                            </label>
+
+                            <textarea
+                                id="keterangan"
+                                rows="4"
+                                placeholder="Masukkan keterangan..."></textarea>
+
+                        </div>
+
+                        <div class="button-group">
+
+                            <button type="submit" class="btn btn-primary">
+
+                                Simpan Data
+
+                            </button>
+
+                            <button type="reset" class="btn btn-secondary">
+
+                                Reset
+
+                            </button>
+
+                        </div>
+
+                    </fieldset>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container footer-content">
+
+            <div>
+
+                <h3>
+                    📚 SILM
+                </h3>
+
+                <p>
+
+                    Sistem Informasi Layanan Mahasiswa berbasis web.
+
+                </p>
+
+            </div>
+
+            <div>
+
+                <h4>
+                    Menu
+                </h4>
+
+                <ul>
+
+                    <li>
+                        <a href="index.html">
+                            Beranda
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="layanan.html">
+                            Form Layanan
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="riwayat.html">
+                            Data Layanan
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © 2026 Sistem Informasi Layanan Mahasiswa
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
